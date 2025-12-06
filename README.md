@@ -1,41 +1,47 @@
-# UserLand Real-Time Chat System 🚀
+# Userland Chat System 🟢
 
-[![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)]()
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub Repo Size](https://img.shields.io/github/repo-size/Eddiejoe33/Userland-Chat-System)]()
-[![Contributors](https://img.shields.io/github/contributors/Eddiejoe33/Userland-Chat-System)]()
-[![GitHub Stars](https://img.shields.io/github/stars/Eddiejoe33/Userland-Chat-System?style=social)]()
-
----
-
-## 🔹 Project Overview
-
-A **production-ready real-time chat system** with automation, offline message delivery, and database persistence.  
-Supports **multiple clients, bots, and observers** with Python 3.10+.  
-
-Designed for **Linux and Android (UserLAnd)** environments.
+[![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/) 
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Build](https://img.shields.io/badge/Build-Passing-brightgreen)]()
+[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)]()
+[![Issues](https://img.shields.io/github/issues/Eddiejoe33/Userland-Chat-System)](https://github.com/Eddiejoe33/Userland-Chat-System/issues)
 
 ---
 
-## 🗂 Features
+## Overview
+**Userland Chat System** is a production-ready, real-time chat automation system with database persistence, offline message delivery, and intelligent automated communication.  
 
-- Real-time messaging without refresh  
-- Automated message communication  
-- Offline message delivery (SQLite)  
-- User authentication & rate limiting  
-- Command system (`/help`, `/list`, `/stats`)  
-- Web interface & REST API ready  
-- Advanced automation rules (keyword-based auto-replies, scheduled messages)
+It features a web interface, REST API, and advanced automation rules to make chatting smarter.
 
 ---
 
-## 💬 Chat System Workflow
+## Features ✅
+- Real-time messaging without refreshing
+- Automated message sequences
+- Keyword-based auto-replies
+- Database persistence (SQLite)
+- Offline message delivery
+- Web interface
+- REST API for integrations
+- Advanced automation rules
+
+---
+
+## Architecture Diagram
 
 ```text
-+----------------+       +----------------+       +----------------+
-|   Client A     | <---> |  Chat Server   | <---> |   Client B     |
-+----------------+       +----------------+       +----------------+
-        |                        |
-        v                        v
-  Automated Bots             Observer Mode
+        ┌───────────────┐
+        │   Clients     │
+        └─────┬─────────┘
+              │
+              │ WebSocket / TCP
+              ▼
+        ┌───────────────┐
+        │   Server      │
+        │  (Python)     │
+        └─────┬─────────┘
+              │
+      ┌───────┴─────────┐
+      │   SQLite DB      │
+      │   Persistence    │
+      └─────────────────┘
