@@ -1,22 +1,41 @@
-# Userland Chat System
+# UserLand Real-Time Chat System 🚀
 
-[![Python](https://img.shields.io/badge/Python-3.10-blue.svg)]()
-[![Status](https://img.shields.io/badge/Status-In_Development-yellow.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-green.svg)]()
-
-A simple automated chat and notification system built using Python, Selenium, and automation scripting on an Android environment using **UserLAnd**.  
-This project demonstrates automation capability for running background tasks, scraping, and sending scheduled communication.
-
----
-
-## 🚀 Features
-
-- Automated tasks & scheduled execution  
-- Selenium-based web automation  
-- Local database logging  
-- Modular Python scripts  
-- Designed to run on Android (UserLAnd Linux)  
+[![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub Repo Size](https://img.shields.io/github/repo-size/Eddiejoe33/Userland-Chat-System)]()
+[![Contributors](https://img.shields.io/github/contributors/Eddiejoe33/Userland-Chat-System)]()
+[![GitHub Stars](https://img.shields.io/github/stars/Eddiejoe33/Userland-Chat-System?style=social)]()
 
 ---
 
-## 📂 Project Structure
+## 🔹 Project Overview
+
+A **production-ready real-time chat system** with automation, offline message delivery, and database persistence.  
+Supports **multiple clients, bots, and observers** with Python 3.10+.  
+
+Designed for **Linux and Android (UserLAnd)** environments.
+
+---
+
+## 🗂 Features
+
+- Real-time messaging without refresh  
+- Automated message communication  
+- Offline message delivery (SQLite)  
+- User authentication & rate limiting  
+- Command system (`/help`, `/list`, `/stats`)  
+- Web interface & REST API ready  
+- Advanced automation rules (keyword-based auto-replies, scheduled messages)
+
+---
+
+## 💬 Chat System Workflow
+
+```text
++----------------+       +----------------+       +----------------+
+|   Client A     | <---> |  Chat Server   | <---> |   Client B     |
++----------------+       +----------------+       +----------------+
+        |                        |
+        v                        v
+  Automated Bots             Observer Mode
