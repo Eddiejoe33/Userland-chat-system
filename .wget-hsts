@@ -1,0 +1,10 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+codeload.github.com	0	0	1764937520	31536000
+download-installer.cdn.mozilla.net	0	0	1764949601	31536000
+pypi.python.org	0	1	1764936844	31536000
+archive.org	0	0	1764942588	15724800
+github.com	0	1	1764949457	31536000
+files.pythonhosted.org	0	1	1764937512	31536000
+pypi.org	0	1	1764936845	31536000

@@ -1,0 +1,53 @@
+cat > email_reminder_bot_fixed.py << 'EOF'
+import os
+import smtplib
+from email.mime.text import MIMEText
+from email.mime.multipart import MIMEMultipart
+import csv
+
+def send_email(sender_email, sender_password, receiver_email, subject, message):
+    try:
+            msg = MIMEMultipart()
+                    msg['From'] = sender_email
+                            msg['To'] = receiver_email
+                                    msg['Subject'] = subject
+                                            msg.attach(MIMEText(message, 'plain'))
+
+                                                            server = smtplib.SMTP('smtp.gmail.com', 587)
+                                                                    server.starttls()
+                                                                            server.login(sender_email, sender_password)
+                                                                                    server.send_message(msg)
+                                                                                            server.quit()
+
+                                                                                                            print(f"Email sent to {receiver_email}")
+                                                                                                                    return True
+                                                                                                                        except Exception as e:
+                                                                                                                                print(f"Failed: {e}")
+                                                                                                                                        return False
+
+                                                                                                                                        def main():
+                                                                                                                                            # FIXED INDENTATION - use your actual credentials
+                                                                                                                                                sender_email = "joeleward949@gmail.com"
+                                                                                                                                                    sender_password = "szpnssreutuhtiga"  # Use Gmail App Password
+
+                                                                                                                                                            # Read from CSV file
+                                                                                                                                                                try:
+                                                                                                                                                                        with open('reminders.csv', 'r') as file:
+                                                                                                                                                                                    reader = csv.reader(file)
+                                                                                                                                                                                                for row in reader:
+                                                                                                                                                                                                                if len(row) >= 2:
+                                                                                                                                                                                                                                    send_email(sender_email, sender_password, row[0], "Reminder", row[1])
+                                                                                                                                                                                                                                        except FileNotFoundError:
+                                                                                                                                                                                                                                                print("reminders.csv not found!")
+                                                                                                                                                                                                                                                        print("Creating example reminders.csv file...")
+
+                                                                                                                                                                                                                                                                        # Create example CSV
+                                                                                                                                                                                                                                                                                with open('reminders.csv', 'w') as file:
+                                                                                                                                                                                                                                                                                            file.write("test@example.com,This is a test reminder\n")
+                                                                                                                                                                                                                                                                                                        file.write("another@example.com,Another reminder message\n")
+
+                                                                                                                                                                                                                                                                                                                        print("Created example reminders.csv. Please edit it with real emails.")
+
+                                                                                                                                                                                                                                                                                                                        if __name__ == "__main__":
+                                                                                                                                                                                                                                                                                                                            main()
+                                                                                                                                                                                                                                                                                                                            EOF)")

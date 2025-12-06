@@ -1,0 +1,7 @@
+automation-demo/
+gophish/
+venv*/
+*.db
+*.log
+__pycache__/
+*.pyc

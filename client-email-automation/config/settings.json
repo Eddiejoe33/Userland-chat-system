@@ -1,0 +1,11 @@
+{
+  "email_provider": "smtp",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender_email": "your-client-email@example.com",
+  "sender_name": "Client Notification System",
+  "daily_limit": 100,
+  "retry_attempts": 3,
+  "delay_between_emails": 2,
+  "log_level": "INFO"
+}

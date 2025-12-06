@@ -1,0 +1,4 @@
+email,name,subject,message,company
+test@example.com,John Doe,Welcome to our service,"We're excited to have you join our platform!",Tech Corp
+test@example.com,Jane Smith,Your account is active,"Your account has been successfully activated.",Marketing Inc
+test@example.com,Bob Wilson,Important update,"Please review the latest updates to our terms.",Sales Co

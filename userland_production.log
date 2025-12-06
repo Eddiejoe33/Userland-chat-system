@@ -1,0 +1,23 @@
+2025-12-06 13:13:37,351 - __main__ - INFO - Database initialized
+2025-12-06 13:13:37,354 - __main__ - INFO - Production Chat Server running on 127.0.0.1:8765
+2025-12-06 13:13:37,354 - __main__ - INFO - Features: Authentication, Database, Offline Messaging
+2025-12-06 13:13:40,618 - __main__ - INFO - New connection from ('127.0.0.1', 39780)
+2025-12-06 13:13:40,710 - __main__ - INFO - Client disconnected: User1
+2025-12-06 13:13:41,711 - __main__ - INFO - New connection from ('127.0.0.1', 39782)
+2025-12-06 13:13:41,782 - __main__ - INFO - Sent 1 pending messages to User2
+2025-12-06 13:13:41,799 - __main__ - INFO - Client disconnected: User2
+2025-12-06 13:13:43,051 - __main__ - INFO - New connection from ('127.0.0.1', 39784)
+2025-12-06 13:13:45,140 - __main__ - INFO - New connection from ('127.0.0.1', 39786)
+2025-12-06 13:13:45,190 - __main__ - INFO - Sent 2 pending messages to AutoBot2
+2025-12-06 13:13:47,193 - __main__ - INFO - New connection from ('127.0.0.1', 39788)
+2025-12-06 13:13:47,875 - __main__ - INFO - Client disconnected: Observer
+2025-12-06 13:13:56,033 - __main__ - INFO - Client disconnected: AutoBot1
+2025-12-06 13:13:56,051 - __main__ - INFO - Client disconnected: AutoBot2
+2025-12-06 13:13:58,230 - __main__ - INFO - New connection from ('127.0.0.1', 39790)
+2025-12-06 13:13:58,316 - __main__ - INFO - Client disconnected: TestUser
+2025-12-06 13:46:01,358 - __main__ - INFO - Database initialized
+2025-12-06 13:46:01,363 - __main__ - INFO - Production Chat Server running on 127.0.0.1:8765
+2025-12-06 13:46:01,364 - __main__ - INFO - Features: Authentication, Database, Offline Messaging
+2025-12-06 13:48:10,835 - __main__ - INFO - Database initialized
+2025-12-06 13:48:10,838 - __main__ - INFO - Production Chat Server running on 127.0.0.1:8765
+2025-12-06 13:48:10,839 - __main__ - INFO - Features: Authentication, Database, Offline Messaging

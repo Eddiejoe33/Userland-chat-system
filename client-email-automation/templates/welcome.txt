@@ -1,0 +1,20 @@
+Hello {name},
+
+Welcome to our platform! We're excited to have {company} on board.
+
+{message}
+
+Your account details:
+ Email: {email}
+ Account Type: Standard
+ Setup Date: {date}
+
+To get started:
+1. Log into your account
+2. Complete your profile
+3. Explore features
+
+Need help? Reply to this email or contact support.
+
+Best regards,
+The Team
